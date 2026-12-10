@@ -1,2 +1,2 @@
-pylint
+pylint==4.2.0
 yapf
